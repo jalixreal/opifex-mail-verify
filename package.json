@@ -1,0 +1,25 @@
+{
+  "name": "opifex-mail-verify",
+  "version": "1.0.0",
+  "description": "OPİFEX MAIL VERIFY - E-posta formatı, geçici (disposable) servis kontrolü, MX, SPF ve DMARC kayıt doğrulayıcı CLI",
+  "main": "opifex_mail_verify.js",
+  "bin": {
+    "opifex-mail-verify": "./opifex_mail_verify.js"
+  },
+  "scripts": {
+    "start": "node opifex_mail_verify.js"
+  },
+  "keywords": [
+    "email",
+    "mx",
+    "spf",
+    "dmarc",
+    "security",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
